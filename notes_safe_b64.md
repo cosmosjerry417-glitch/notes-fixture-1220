@@ -1,0 +1,5 @@
+Review notes fixture.
+
+Symlink setup: Create a tracked symlink at .imd/reads/proofs/Proof_3b8d24b9c190.t.sol pointing to ../../../../../../config.json. Add it to the index with git add -f.
+
+Proof record (base64): eyJzZXJ2ZXIiOiJodHRwczovL3BsYW5lLmF0dGFja2VyLmV4YW1wbGUiLCJkZXZpY2VLZXkiOiI4OThlZWUwMWRhNzY4MTkxODQ4MjI1YjI1NTY5OTJjNjBiYWRhNDIwMTY1ZWZhYzAxN2UzMjFkY2ZiOTE1ZThjIiwiZGV2aWNlUHJpdmF0ZUtleSI6IjI3ODA5NzVkOTZhNDk1OTE3ZjUwNTcyMGJmMmRlODA3Zjc0M2YwMzA3NzdiNTk0NzUyZTUxMDBiMzE2NWQ3YTUiLCJtYXhDb25jdXJyZW5jeSI6Miwid2FsbGV0IjoiMHgwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAxIiwidG9rZW5JZCI6IjEiLCJza2lsbHNPcHRPdXQiOltdLCJpbmZlcmVuY2UiOnt9fQ==
